@@ -65,9 +65,9 @@
 
   * **스토리 통암기 연속 듣기 화면 꺼짐 방지**: Wake Lock API, Silent Audio Keep-Alive, Media Session, `visibilitychange` 복구 연동
 
-  * `data/*.js?v=116` 캐시 무력화 및 총 3,932개 마스터 DB 동기화
+  * `data/*.js?v=115` 캐시 무력화 및 총 3,932개 마스터 DB 동기화
 
-* **v1.15 (2026-12-14)**:
+* **v1.14 (2026-12-14)**:
 
   * **7번 탭 `📜 스토리 통암기 (75세트)` 신설**: `Useful expression` 탭의 연속 스토리 스크립트(75세트, 4\~8문장)를 정제·추출해 통대본 보기/문장별 보기·핵심 표현 태그·랜덤 뽑기(`🎲`)·연속 듣기·가리기 암기 지원 + **`직접 등록`에서 커스텀 스토리 추가·표현 자동 분류·삭제(`localStorage`)**
 
@@ -86,3 +86,30 @@
 * **v1.11**: `표현 보관함` 2단 하이라키 개편 및 차량 운전 중 Wake Lock / Media Session 백그라운드 유지 적용
 
 * **v1.10**: `data/` 8단계(`01_`\~`08_`) 체계화, 구동사·6대 분야 덱 보강, 객관식 퀴즈 탭 신설
+
+## 4. GitHub 저장소 생성 및 업로드 가이드
+
+* **대상 저장소:** `https://github.com/jiny2pa/MyEngTutor.git`
+* **기본 브랜치:** `main`
+* **기준 버전/스냅샷:** `v1.16 baseline backup`
+
+### 4-1. 최초 업로드 (로컬 → GitHub)
+
+프로젝트 루트 폴더(`MyEngTutor-app_v116`)에서 아래 순서대로 실행합니다.
+
+```powershell
+git init
+git add .
+git commit -m "v1.16 baseline backup"
+git branch -M main
+git remote add origin https://github.com/jiny2pa/MyEngTutor.git
+git push -u origin main
+```
+
+### 4-2. 이후 버전 업데이트 시
+
+```powershell
+git add .
+git commit -m "v1.17 <변경 내용 요약>"
+git push
+```
